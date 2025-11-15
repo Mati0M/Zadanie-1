@@ -1,0 +1,10 @@
+# Minimalny plik konfiguracyjny doxygen
+PROJECT_NAME           = "DoublyLinkedList"
+OUTPUT_DIRECTORY       = docs
+GENERATE_LATEX         = YES
+GENERATE_HTML          = YES
+INPUT                  = include src
+RECURSIVE              = YES
+QUIET                  = YES
+EXTRACT_ALL            = YES
+FILE_PATTERNS          = *.h *.hpp *.cpp
